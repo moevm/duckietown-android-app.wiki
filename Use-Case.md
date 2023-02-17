@@ -82,4 +82,4 @@
 
 # Макет
 
-[layout](https://github.com/moevm/adfmp1h23-duckietown/blob/layout/layout.png)
+![Макет](https://github.com/moevm/adfmp1h23-duckietown/blob/layout/layout.png)

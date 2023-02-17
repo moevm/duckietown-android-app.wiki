@@ -81,3 +81,5 @@
 * Нажать на иконку шестеренки в правом верхнем углу – произошел переход на экран настроек приложения.
 
 # Макет
+
+[layout](https://github.com/moevm/adfmp1h23-duckietown/blob/layout/layout.png)
